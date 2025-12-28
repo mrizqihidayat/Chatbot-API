@@ -19,9 +19,9 @@ app.use(express.json());
 
 app.use(express.static(path.join(__dirname, 'public')));
 
-const PORT = 3000;
+const PORT = 3001;
 app.listen(PORT, () => {
-  console.log(`Server ready on http://localhost:${PORT}`);
+    console.log(`Server ready on http://localhost:${PORT}`);
 });
 
 app.post('/api/chat', async (req, res) => {

@@ -2,7 +2,6 @@ const form = document.getElementById('chat-form');
 const input = document.getElementById('user-input');
 const chatBox = document.getElementById('chat-box');
 
-// Store conversation history
 const conversation = [];
 
 /**
